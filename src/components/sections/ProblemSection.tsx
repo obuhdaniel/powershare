@@ -20,7 +20,7 @@ const stats = [
   },
   {
     image: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=80',
-    stat: '$Bn',
+    stat: '$1Bn',
     label: 'Lost annually',
     description: 'to energy poverty & outages',
     accent: '#38bdf8',
